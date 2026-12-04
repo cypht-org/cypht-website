@@ -16,6 +16,19 @@
   },
 ] %}
 
+{% set custom_integration_menus = [
+  {
+    id: 3,
+    title: "Integration blueprint",
+    href: "integration/custom",
+  },
+  {
+    id: 4,
+    title: "Tiki integration tutorial",
+    href: "integration/custom-tiki-tutorial",
+  },
+] %}
+
 <div
 	class="col-lg-3 col-xl-2  menu-content">
 	{#  #}
@@ -51,6 +64,18 @@
 					{% endfor %}
 				</ul>
 			</div>
+			<div class="toc-section">
+				<div class="guide-nav-header">
+					<p>Alternatively</p>
+				</div>
+				<ul>
+					{% for child in custom_integration_menus %}
+						<li>
+							<a href="{{url(child.href)}}" class="{{child.id == page.id ? 'active' : ''}}">{{child.title}}</a>
+						</li>
+					{% endfor %}
+				</ul>
+			</div>
 		</nav>
 	</div>
 	<!-- on mobile -->
@@ -70,6 +95,16 @@
 								{% set _child_id = child.id %}
 								{#  #}
 								<a href="{{url(child.href)}}" class="{{_child_id == page.id ? 'active' : ''}}">{{child.title}}</a>
+							</li>
+						{% endfor %}
+					</ul>
+				</div>
+				<div class="toc-section">
+					<p>Alternatively</p>
+					<ul>
+						{% for child in custom_integration_menus %}
+							<li>
+								<a href="{{url(child.href)}}" class="{{child.id == page.id ? 'active' : ''}}">{{child.title}}</a>
 							</li>
 						{% endfor %}
 					</ul>
