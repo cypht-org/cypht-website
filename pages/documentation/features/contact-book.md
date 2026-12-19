@@ -10,8 +10,8 @@ toc_labels:
   adding_contacts: Adding Contacts
   contact_benefits: Benefits
 nav_prev:
-  label: Tags & Folders
-  url: /documentation/features/tags
+  label: Sharing IMAP Folders
+  url: /documentation/features/shared-folders
 nav_next:
   label: Calendar
   url: /documentation/features/calendar

@@ -14,8 +14,8 @@ nav_prev:
   label: Search & Filters
   url: /documentation/features/search-filters
 nav_next:
-  label: Contact Book
-  url: /documentation/features/contact-book
+  label: Sharing IMAP Folders
+  url: /documentation/features/shared-folders
 ---
 
 ## Email Organization {#overview}
